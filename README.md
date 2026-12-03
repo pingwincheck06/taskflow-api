@@ -52,7 +52,6 @@ Swagger: `http://localhost:3002/api/docs`
 Для наполнения базы тестовыми данными:
 
 ```bash
-docker compose exec api npm run db:seed
 ```
 
 ## Эндпоинты
